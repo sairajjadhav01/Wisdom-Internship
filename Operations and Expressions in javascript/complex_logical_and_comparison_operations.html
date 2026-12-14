@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assignment 7 - Voting Eligibility</title>
+</head>
+<body>
+<h2>Voting Eligibility Checker</h2>
+   <script>
+
+        let age = parseInt(prompt("Enter age:"));
+
+        let isCitizen = prompt("Are you a citizen (true/false)?") === "true";
+
+        let isNotCitizen = !isCitizen;
+
+        let canVote = (age >= 18) && !isNotCitizen;
+
+        console.log("Eligible to vote:", canVote);
+    </script>
+</body>
+</html>
