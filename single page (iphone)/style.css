@@ -1,0 +1,172 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-brand {
+    font-size: 24px;
+}
+
+.nav-link {
+    margin-left: 10px;
+}
+
+.nav-link:hover {
+    color: orange;
+}
+/* Hero Section */
+
+/* Hero Section */
+
+.slider-image {
+    width: 100%;
+    height: 380px;
+    object-fit: contain;
+    background-color: #f5f5f5;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.carousel-caption h2 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.carousel-caption p {
+    font-size: 16px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .slider-image {
+        height: 220px;
+    }
+
+    .carousel-caption {
+        padding: 8px;
+    }
+
+    .carousel-caption h2 {
+        font-size: 18px;
+    }
+
+    .carousel-caption p {
+        font-size: 12px;
+    }
+
+}
+/* Information Section */
+
+#info {
+    background-color: #6c757d;
+}
+
+#info h2 {
+    font-weight: bold;
+}
+
+#info ul li {
+    padding: 12px;
+    font-size: 16px;
+}
+/* Products Section */
+
+#products {
+    background-color: #f8f9fa;
+}
+
+#products h2 {
+    font-weight: bold;
+}
+
+/* Product Images */
+
+.product-image {
+    height: 250px;
+    object-fit: contain;
+    padding: 15px;
+}
+
+/* Product Cards */
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+#configuration {
+    background-color: #f8f9fa;
+}
+
+#configuration h2 {
+    font-weight: bold;
+}
+
+#configuration table {
+    background-color: white;
+}
+#gallery {
+    background-color: #ffffff;
+}
+
+#gallery h2 {
+    font-weight: bold;
+}
+
+.gallery-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: 5px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.nav-tabs .nav-link {
+    color: #212529;
+}
+
+.nav-tabs .nav-link.active {
+    background-color: #212529;
+    color: white;
+}
+#contact h2 {
+    font-weight: bold;
+}
+
+#contact form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+#contact .form-control {
+    padding: 10px;
+}
+
+#contact .btn {
+    border-radius: 5px;
+}
+/* Footer Styling */
+footer h4 {
+    font-weight: bold;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+footer hr {
+    border-color: white;
+}
